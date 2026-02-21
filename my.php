@@ -14,10 +14,10 @@ if (!$action || !$query) {
 }
 
 $host = $_POST['host'] ?? '127.0.0.1';
-$database = $_POST['database'] ?? 'modificaterp';
+$database = $_POST['database'] ?? 'db';
 $user = $_POST['user'] ?? 'root';
 $password = $_POST['password'] ?? '';
-$port = intval($_POST['port'] ?? 3306);
+$port = intval($_POST['port'] ?? 3307);
 
 try {
     $dsn = "mysql:host=$host;port=$port;dbname=$database;charset=utf8mb4";
